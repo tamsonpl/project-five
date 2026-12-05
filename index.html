@@ -1,12 +1,642 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="fa" dir="rtl">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ایفل پرینت | چاپ آنلاین اسناد و جزوه</title>
+  <meta name="description" content="ایفل پرینت؛ سفارش آنلاین چاپ اسناد، جزوه و دفترچه با تنظیمات دلخواه، قیمت شفاف و تحویل درب منزل.">
+  <meta name="theme-color" content="#173B8F">
+  <link rel="preload" href="assets/fonts/vazirmatn-arabic.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/fonts.css">
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/header.css">
+  <link rel="stylesheet" href="css/hero.css">
+  <link rel="stylesheet" href="css/sections.css">
+  <link rel="stylesheet" href="css/footer.css">
 </head>
 <body>
-    
-    <script src="script.js"></script>
+
+  <a class="skip-link" href="#main">پرش به محتوای اصلی</a>
+
+  <!-- آیکون‌ها -->
+  <svg class="icon-sprite" aria-hidden="true" focusable="false">
+    <symbol id="i-arrow-left" viewBox="0 0 24 24"><path d="M19 12H5M11 6l-6 6 6 6"/></symbol>
+    <symbol id="i-arrow-right" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></symbol>
+    <symbol id="i-upload" viewBox="0 0 24 24"><path d="M12 16V4m0 0L7 9m5-5 5 5"/><path d="M4 17v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2"/></symbol>
+    <symbol id="i-file" viewBox="0 0 24 24"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8l-5-5Z"/><path d="M14 3v5h5"/><path d="M9 13h6M9 17h4"/></symbol>
+    <symbol id="i-book" viewBox="0 0 24 24"><path d="M12 6c-1.5-1.6-3.6-2-6-2H4v14h2c2.4 0 4.5.4 6 2 1.5-1.6 3.6-2 6-2h2V4h-2c-2.4 0-4.5.4-6 2Z"/><path d="M12 6v14"/></symbol>
+    <symbol id="i-layers" viewBox="0 0 24 24"><path d="m12 3 9 5-9 5-9-5 9-5Z"/><path d="m3 13 9 5 9-5"/></symbol>
+    <symbol id="i-swatches" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1.6"/><rect x="14" y="3" width="7" height="7" rx="1.6"/><rect x="3" y="14" width="7" height="7" rx="1.6"/><rect x="14" y="14" width="7" height="7" rx="1.6"/></symbol>
+    <symbol id="i-building" viewBox="0 0 24 24"><path d="M4 21V5a2 2 0 0 1 2-2h6a2 2 0 0 1 2 2v16"/><path d="M14 9h4a2 2 0 0 1 2 2v10"/><path d="M8 7h2M8 11h2M8 15h2M18 13h.01M18 17h.01M2 21h20"/></symbol>
+    <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3 5 6v6c0 4.5 3 7.5 7 9 4-1.5 7-4.5 7-9V6l-7-3Z"/><path d="m9 12 2 2 4-4"/></symbol>
+    <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
+    <symbol id="i-truck" viewBox="0 0 24 24"><path d="M3 7h10v9H3z"/><path d="M13 10h4l4 4v2h-8"/><circle cx="7" cy="18" r="2"/><circle cx="17" cy="18" r="2"/></symbol>
+    <symbol id="i-sparkle" viewBox="0 0 24 24"><path d="m12 3 1.6 4.4L18 9l-4.4 1.6L12 15l-1.6-4.4L6 9l4.4-1.6L12 3Z"/><path d="M18 15l.8 2.2L21 18l-2.2.8L18 21l-.8-2.2L15 18l2.2-.8L18 15Z"/></symbol>
+    <symbol id="i-headset" viewBox="0 0 24 24"><path d="M4 13a8 8 0 0 1 16 0"/><path d="M4 13v3a2 2 0 0 0 2 2h2v-7H6a2 2 0 0 0-2 2Z"/><path d="M20 13v3a2 2 0 0 1-2 2h-2v-7h2a2 2 0 0 1 2 2Z"/></symbol>
+    <symbol id="i-sliders" viewBox="0 0 24 24"><path d="M4 8h10M18 8h2M4 16h4M12 16h8"/><circle cx="16" cy="8" r="2"/><circle cx="10" cy="16" r="2"/></symbol>
+    <symbol id="i-tag" viewBox="0 0 24 24"><path d="M12 3H5a2 2 0 0 0-2 2v7l9 9 9-9-9-9Z"/><circle cx="8" cy="8" r="1.2"/></symbol>
+    <symbol id="i-zap" viewBox="0 0 24 24"><path d="M13 3 5 14h6l-1 7 8-11h-6l1-7Z"/></symbol>
+    <symbol id="i-printer" viewBox="0 0 24 24"><path d="M7 8V3h10v5"/><rect x="4" y="8" width="16" height="8" rx="2"/><path d="M7 14h10v7H7z"/></symbol>
+    <symbol id="i-grid" viewBox="0 0 24 24"><rect x="4" y="4" width="7" height="7" rx="1.5"/><rect x="13" y="4" width="7" height="7" rx="1.5"/><rect x="4" y="13" width="7" height="7" rx="1.5"/><rect x="13" y="13" width="7" height="7" rx="1.5"/></symbol>
+    <symbol id="i-users" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.2"/><path d="M3.5 20a5.5 5.5 0 0 1 11 0"/><path d="M16 5.5a3 3 0 0 1 0 5.8"/><path d="M17.5 14.2A5.5 5.5 0 0 1 20.5 20"/></symbol>
+    <symbol id="i-play" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="m10 8.5 6 3.5-6 3.5v-7Z"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></symbol>
+    <symbol id="i-phone" viewBox="0 0 24 24"><path d="M5 4h3l2 5-2.5 1.5a12 12 0 0 0 6 6L15 14l5 2v3a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2Z"/></symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21s7-6 7-11a7 7 0 1 0-14 0c0 5 7 11 7 11Z"/><circle cx="12" cy="10" r="2.5"/></symbol>
+    <symbol id="i-calculator" viewBox="0 0 24 24"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="M8 7h8"/><path d="M8 11h.01M12 11h.01M16 11h.01M8 15h.01M12 15h.01M16 15h.01M8 19h.01M12 19h.01M16 19h.01"/></symbol>
+  </svg>
+
+  <header class="site-header" data-header>
+    <div class="container header__inner">
+      <a class="brand" href="#top" aria-label="ایفل پرینت، صفحه اصلی">
+        <span class="brand__mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none">
+            <path d="M7 3h6l5 5v13a1 1 0 0 1-1 1H7a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1Z" fill="#fff"/>
+            <path d="M13 3v5h5" fill="#cfdcf8"/>
+            <path d="M9 12h6M9 16h4" stroke="#315CCB" stroke-width="1.6" stroke-linecap="round"/>
+          </svg>
+        </span>
+        <span class="brand__text">
+          <strong>ایفل پرینت</strong>
+          <small>EIFFEL PRINT</small>
+        </span>
+      </a>
+
+      <nav class="nav" aria-label="ناوبری اصلی">
+        <ul class="nav__list">
+          <li><a class="nav__link is-active" href="#top">خانه</a></li>
+          <li><a class="nav__link" href="#services">خدمات چاپ</a></li>
+          <li><a class="nav__link" href="#how-it-works">چطور کار می‌کند</a></li>
+          <li><a class="nav__link" href="#about">درباره ما</a></li>
+          <li><a class="nav__link" href="#contact">تماس با ما</a></li>
+        </ul>
+      </nav>
+
+      <div class="header__actions">
+        <a class="header__login" href="#contact">ورود / ثبت‌نام</a>
+        <a class="btn btn--primary btn--cta" href="#order" aria-label="شروع سفارش">
+          <span class="btn__label">شروع سفارش</span>
+          <svg class="icon" aria-hidden="true"><use href="#i-arrow-left"/></svg>
+        </a>
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="mobile-menu" aria-label="باز کردن منو" data-menu-toggle>
+          <svg class="icon nav-toggle__open" aria-hidden="true"><use href="#i-menu"/></svg>
+          <svg class="icon nav-toggle__close" aria-hidden="true"><use href="#i-close"/></svg>
+        </button>
+      </div>
+    </div>
+
+    <div class="mobile-menu" id="mobile-menu">
+      <nav aria-label="ناوبری موبایل">
+        <ul class="mobile-menu__list">
+          <li><a href="#top" data-menu-link>خانه</a></li>
+          <li><a href="#services" data-menu-link>خدمات چاپ</a></li>
+          <li><a href="#how-it-works" data-menu-link>چطور کار می‌کند</a></li>
+          <li><a href="#about" data-menu-link>درباره ما</a></li>
+          <li><a href="#contact" data-menu-link>تماس با ما</a></li>
+        </ul>
+      </nav>
+      <div class="mobile-menu__actions">
+        <a class="btn btn--ghost btn--block" href="#contact" data-menu-link>ورود / ثبت‌نام</a>
+        <a class="btn btn--primary btn--block" href="#order" data-menu-link>
+          شروع سفارش
+          <svg class="icon" aria-hidden="true"><use href="#i-arrow-left"/></svg>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <!-- ================= HERO ================= -->
+    <section class="hero" id="top">
+      <div class="hero__bg" aria-hidden="true"></div>
+      <div class="container">
+        <div class="hero__grid">
+
+          <div class="hero__content" data-reveal>
+            <p class="eyebrow">چاپ آنلاین اسناد و جزوه</p>
+            <h1>چاپ آنلاین، <span class="hl">ساده‌تر از همیشه</span></h1>
+            <p class="hero__lead">فایل‌هات رو آپلود کن، مشخصات چاپ رو انتخاب کن و سفارش رو بدون مراجعه حضوری ثبت کن.</p>
+
+            <ul class="hero__benefits">
+              <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>سفارش آسان آنلاین</li>
+              <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>کیفیت چاپ حرفه‌ای</li>
+              <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>تحویل درب منزل</li>
+            </ul>
+
+            <div class="hero__actions">
+              <a class="btn btn--primary btn--lg" href="#order">
+                شروع چاپ
+                <svg class="icon" aria-hidden="true"><use href="#i-arrow-left"/></svg>
+              </a>
+              <a class="btn btn--ghost btn--lg" href="#how-it-works">
+                <svg class="icon" aria-hidden="true"><use href="#i-play"/></svg>
+                چطور کار می‌کند
+              </a>
+            </div>
+          </div>
+
+          <div class="hero__panel" data-reveal style="--i:1">
+            <div class="order-card" id="order">
+              <div class="order-card__head">
+                <div>
+                  <p class="order-card__kicker">سفارش سریع</p>
+                  <h2 class="order-card__title">محاسبه آنلاین قیمت چاپ</h2>
+                </div>
+                <span class="badge">پیش‌نمایش</span>
+              </div>
+
+              <form class="order-form" novalidate data-order-form>
+                <div class="dropzone" data-dropzone>
+                  <input class="dropzone__input" type="file" id="order-file" accept="application/pdf,.pdf" data-file-input>
+                  <label class="dropzone__body" for="order-file">
+                    <span class="dropzone__icon" aria-hidden="true"><svg class="icon"><use href="#i-upload"/></svg></span>
+                    <span class="dropzone__title">فایل PDF را اینجا رها کنید</span>
+                    <span class="dropzone__hint">یا برای انتخاب فایل کلیک کنید — فقط PDF</span>
+                  </label>
+                  <div class="file-chip" data-file-chip hidden>
+                    <span class="file-chip__icon" aria-hidden="true"><svg class="icon"><use href="#i-file"/></svg></span>
+                    <span class="file-chip__meta">
+                      <strong data-file-name>—</strong>
+                      <small data-file-size></small>
+                    </span>
+                    <button class="file-chip__remove" type="button" data-file-remove aria-label="حذف فایل">
+                      <svg class="icon" aria-hidden="true"><use href="#i-close"/></svg>
+                    </button>
+                  </div>
+                </div>
+
+                <div class="form-grid">
+                  <fieldset class="field">
+                    <legend class="field__label">اندازه کاغذ</legend>
+                    <div class="segmented">
+                      <label><input type="radio" name="size" value="A4" checked><span>A4</span></label>
+                      <label><input type="radio" name="size" value="A3"><span>A3</span></label>
+                    </div>
+                  </fieldset>
+
+                  <fieldset class="field">
+                    <legend class="field__label">حالت چاپ</legend>
+                    <div class="segmented">
+                      <label><input type="radio" name="mode" value="bw" checked><span>سیاه‌وسفید</span></label>
+                      <label><input type="radio" name="mode" value="color"><span>رنگی</span></label>
+                    </div>
+                  </fieldset>
+
+                  <fieldset class="field">
+                    <legend class="field__label">نوع چاپ</legend>
+                    <div class="segmented">
+                      <label><input type="radio" name="sides" value="single" checked><span>یک‌رو</span></label>
+                      <label><input type="radio" name="sides" value="double"><span>دورو</span></label>
+                    </div>
+                  </fieldset>
+
+                  <div class="field">
+                    <label class="field__label" for="copies">تعداد نسخه</label>
+                    <div class="stepper">
+                      <button type="button" data-step="-1" aria-label="کاهش تعداد نسخه">−</button>
+                      <input id="copies" type="text" inputmode="numeric" value="۱" data-copies>
+                      <button type="button" data-step="1" aria-label="افزایش تعداد نسخه">+</button>
+                    </div>
+                  </div>
+
+                  <div class="field field--wide">
+                    <label class="field__label" for="pages">تعداد صفحات</label>
+                    <div class="input-wrap">
+                      <input id="pages" type="text" inputmode="numeric" value="۵۰" data-pages>
+                      <span class="input-wrap__unit">صفحه</span>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="price-box" data-price-box>
+                  <div class="price-box__top">
+                    <span>هزینه تقریبی</span>
+                    <span class="price-box__hint" data-price-hint>۵۰ صفحه × ۱ نسخه</span>
+                  </div>
+                  <p class="price-box__value"><span data-price>۰</span><small>تومان</small></p>
+                </div>
+
+                <button class="btn btn--primary btn--block order-form__submit" type="submit">
+                  ادامه سفارش
+                  <svg class="icon" aria-hidden="true"><use href="#i-arrow-left"/></svg>
+                </button>
+
+                <p class="order-form__note">قیمت نهایی و ثبت سفارش پس از اتصال به ووکامرس محاسبه می‌شود.</p>
+                <p class="form-alert" data-form-alert role="status" hidden></p>
+              </form>
+            </div>
+          </div>
+
+        </div>
+
+        <ul class="trust-strip" data-reveal>
+          <li>
+            <span class="trust-strip__icon" aria-hidden="true"><svg class="icon"><use href="#i-truck"/></svg></span>
+            <span><strong>ارسال به سراسر کشور</strong><small>تحویل درب منزل</small></span>
+          </li>
+          <li>
+            <span class="trust-strip__icon" aria-hidden="true"><svg class="icon"><use href="#i-shield"/></svg></span>
+            <span><strong>کیفیت تضمین‌شده</strong><small>کنترل کیفیت پیش از چاپ</small></span>
+          </li>
+          <li>
+            <span class="trust-strip__icon" aria-hidden="true"><svg class="icon"><use href="#i-headset"/></svg></span>
+            <span><strong>پشتیبانی پاسخگو</strong><small>همراه شما در تمام مراحل</small></span>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ================= SERVICES ================= -->
+    <section class="section" id="services">
+      <div class="container">
+        <header class="section-head" data-reveal>
+          <p class="eyebrow">خدمات چاپ</p>
+          <h2>هر آنچه برای یک چاپ حرفه‌ای لازم دارید</h2>
+          <p class="lead">چهار سرویس اصلی، یک استاندارد ثابت: دقت در چاپ و شفافیت در قیمت.</p>
+        </header>
+
+        <div class="grid grid--4">
+          <article class="card card--service" data-reveal style="--i:0">
+            <span class="card__icon" aria-hidden="true"><svg class="icon"><use href="#i-book"/></svg></span>
+            <h3>چاپ جزوه و دفترچه</h3>
+            <p>جزوه‌های دانشجویی و دفترچه‌های آموزشی با صحافی تمیز و صفحات یکدست.</p>
+            <a class="link-arrow" href="#order">بیشتر بدانید <svg class="icon" aria-hidden="true"><use href="#i-arrow-left"/></svg></a>
+          </article>
+
+          <article class="card card--service" data-reveal style="--i:1">
+            <span class="card__icon" aria-hidden="true"><svg class="icon"><use href="#i-file"/></svg></span>
+            <h3>چاپ اسناد و فایل‌ها</h3>
+            <p>از یک برگ تا صدها برگ؛ فایل PDF را آپلود کنید و چاپ را به ما بسپارید.</p>
+            <a class="link-arrow" href="#order">بیشتر بدانید <svg class="icon" aria-hidden="true"><use href="#i-arrow-left"/></svg></a>
+          </article>
+
+          <article class="card card--service" data-reveal style="--i:2">
+            <span class="card__icon" aria-hidden="true"><svg class="icon"><use href="#i-swatches"/></svg></span>
+            <h3>چاپ رنگی و سیاه‌وسفید</h3>
+            <p>انتخاب دقیق حالت چاپ برای هر سفارش، با قیمت مشخص و بدون هزینه پنهان.</p>
+            <a class="link-arrow" href="#order">بیشتر بدانید <svg class="icon" aria-hidden="true"><use href="#i-arrow-left"/></svg></a>
+          </article>
+
+          <article class="card card--service" data-reveal style="--i:3">
+            <span class="card__icon" aria-hidden="true"><svg class="icon"><use href="#i-building"/></svg></span>
+            <h3>چاپ انبوه و سازمانی</h3>
+            <p>سفارش‌های حجم بالا برای سازمان‌ها، دانشگاه‌ها و تیم‌های کاری.</p>
+            <a class="link-arrow" href="#corporate">بیشتر بدانید <svg class="icon" aria-hidden="true"><use href="#i-arrow-left"/></svg></a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= PORTFOLIO ================= -->
+    <section class="section section--tint" id="portfolio">
+      <div class="container">
+        <header class="section-head section-head--row" data-reveal>
+          <div>
+            <p class="eyebrow">نمونه کارها</p>
+            <h2>تجربه‌ای بهتر از چاپ</h2>
+            <p class="lead">نگاهی نزدیک به خروجی کار؛ از صحافی جزوه تا دسته‌های کاغذ آماده تحویل.</p>
+          </div>
+          <div class="carousel__nav" aria-label="کنترل نمونه کارها">
+            <button type="button" data-carousel-prev aria-label="نمونه قبلی"><svg class="icon" aria-hidden="true"><use href="#i-arrow-right"/></svg></button>
+            <button type="button" data-carousel-next aria-label="نمونه بعدی"><svg class="icon" aria-hidden="true"><use href="#i-arrow-left"/></svg></button>
+          </div>
+        </header>
+      </div>
+
+      <div class="carousel" data-carousel>
+        <ul class="carousel__track">
+          <li class="carousel__item">
+            <article class="work-card">
+              <div class="art art--booklet" aria-hidden="true"><span class="sheet s1"></span><span class="sheet s2"></span><span class="sheet s3"></span></div>
+              <div class="work-card__body">
+                <h3>صحافی جزوه</h3>
+                <p>لبه‌های تمیز، صحافی محکم و ظاهری مرتب.</p>
+              </div>
+            </article>
+          </li>
+          <li class="carousel__item">
+            <article class="work-card">
+              <div class="art art--stack" aria-hidden="true"><span class="sheet s1"></span><span class="sheet s2"></span><span class="sheet s3"></span></div>
+              <div class="work-card__body">
+                <h3>دسته کاغذ A4</h3>
+                <p>کاغذهای برش‌خورده با کیفیت یکدست.</p>
+              </div>
+            </article>
+          </li>
+          <li class="carousel__item">
+            <article class="work-card">
+              <div class="art art--color" aria-hidden="true"><span class="sheet s1"></span><span class="sheet s2"></span></div>
+              <div class="work-card__body">
+                <h3>چاپ رنگی</h3>
+                <p>پوشش رنگی یکنواخت و جزئیات واضح.</p>
+              </div>
+            </article>
+          </li>
+          <li class="carousel__item">
+            <article class="work-card">
+              <div class="art art--notes" aria-hidden="true"><span class="sheet s1"></span><span class="sheet s2"></span><span class="sheet s3"></span></div>
+              <div class="work-card__body">
+                <h3>صفحات فنبسته</h3>
+                <p>جزوه‌های چندبخشی، مرتب و قابل ورق زدن.</p>
+              </div>
+            </article>
+          </li>
+          <li class="carousel__item">
+            <article class="work-card">
+              <div class="art art--cards" aria-hidden="true"><span class="sheet s1"></span><span class="sheet s2"></span><span class="sheet s3"></span></div>
+              <div class="work-card__body">
+                <h3>کارت ویزیت</h3>
+                <p>برش دقیق و جنس کاغذ مناسب.</p>
+              </div>
+            </article>
+          </li>
+          <li class="carousel__item">
+            <article class="work-card">
+              <div class="art art--poster" aria-hidden="true"><span class="sheet s1"></span><span class="sheet s2"></span></div>
+              <div class="work-card__body">
+                <h3>پوستر و بروشور</h3>
+                <p>چاپ بزرگ با جزئیات شارپ.</p>
+              </div>
+            </article>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ================= HOW IT WORKS ================= -->
+    <section class="section" id="how-it-works">
+      <div class="container">
+        <header class="section-head section-head--center" data-reveal>
+          <p class="eyebrow">فرایند سفارش</p>
+          <h2>سفارش چاپ در چهار قدم ساده</h2>
+          <p class="lead">از آپلود فایل تا تحویل سفارش، مسیر مشخص و بدون ابهام است.</p>
+        </header>
+
+        <div class="steps" data-steps>
+          <span class="steps__line" aria-hidden="true"><span class="steps__line-fill" data-steps-fill></span></span>
+          <ol class="steps__list">
+            <li class="step" data-reveal>
+              <span class="step__num" aria-hidden="true">۰۱</span>
+              <span class="step__icon" aria-hidden="true"><svg class="icon"><use href="#i-upload"/></svg></span>
+              <h3>آپلود فایل</h3>
+              <p>فایل PDF خود را در همین صفحه بارگذاری کنید.</p>
+            </li>
+            <li class="step" data-reveal style="--i:1">
+              <span class="step__num" aria-hidden="true">۰۲</span>
+              <span class="step__icon" aria-hidden="true"><svg class="icon"><use href="#i-sliders"/></svg></span>
+              <h3>انتخاب تنظیمات</h3>
+              <p>اندازه، رنگ، نوع چاپ و تعداد نسخه را مشخص کنید.</p>
+            </li>
+            <li class="step" data-reveal style="--i:2">
+              <span class="step__num" aria-hidden="true">۰۳</span>
+              <span class="step__icon" aria-hidden="true"><svg class="icon"><use href="#i-calculator"/></svg></span>
+              <h3>تأیید و پرداخت</h3>
+              <p>هزینه نهایی را ببینید و سفارش را ثبت کنید.</p>
+            </li>
+            <li class="step" data-reveal style="--i:3">
+              <span class="step__num" aria-hidden="true">۰۴</span>
+              <span class="step__icon" aria-hidden="true"><svg class="icon"><use href="#i-truck"/></svg></span>
+              <h3>دریافت سفارش</h3>
+              <p>سفارش چاپ می‌شود و به آدرس شما ارسال می‌شود.</p>
+            </li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= WHY US ================= -->
+    <section class="section section--tint" id="why">
+      <div class="container">
+        <header class="section-head" data-reveal>
+          <p class="eyebrow">مزیت‌های ایفل پرینت</p>
+          <h2>چرا ایفل پرینت؟</h2>
+          <p class="lead">چاپ بدون رفت‌وآمد، با تنظیماتی که خودتان انتخاب می‌کنید و قیمتی که از قبل می‌دانید.</p>
+        </header>
+
+        <div class="grid grid--3">
+          <article class="card card--feature" data-reveal style="--i:0">
+            <span class="card__icon" aria-hidden="true"><svg class="icon"><use href="#i-zap"/></svg></span>
+            <h3>سفارش آسان آنلاین</h3>
+            <p>بدون تماس تلفنی و مراجعه حضوری؛ همه‌چیز از همین صفحه.</p>
+          </article>
+          <article class="card card--feature" data-reveal style="--i:1">
+            <span class="card__icon" aria-hidden="true"><svg class="icon"><use href="#i-sliders"/></svg></span>
+            <h3>گزینه‌های چاپ قابل تنظیم</h3>
+            <p>اندازه، رنگ، نوع چاپ و تعداد را خودتان انتخاب کنید.</p>
+          </article>
+          <article class="card card--feature" data-reveal style="--i:2">
+            <span class="card__icon" aria-hidden="true"><svg class="icon"><use href="#i-tag"/></svg></span>
+            <h3>قیمت‌گذاری شفاف</h3>
+            <p>هزینه تقریبی را پیش از ثبت سفارش می‌بینید.</p>
+          </article>
+          <article class="card card--feature" data-reveal style="--i:3">
+            <span class="card__icon" aria-hidden="true"><svg class="icon"><use href="#i-printer"/></svg></span>
+            <h3>کیفیت چاپ حرفه‌ای</h3>
+            <p>کنترل کیفیت پیش از چاپ، روی هر سفارش.</p>
+          </article>
+          <article class="card card--feature" data-reveal style="--i:4">
+            <span class="card__icon" aria-hidden="true"><svg class="icon"><use href="#i-clock"/></svg></span>
+            <h3>صرفه‌جویی در زمان</h3>
+            <p>سفارش در چند دقیقه، بدون صف و رفت‌وآمد.</p>
+          </article>
+          <article class="card card--feature" data-reveal style="--i:5">
+            <span class="card__icon" aria-hidden="true"><svg class="icon"><use href="#i-truck"/></svg></span>
+            <h3>تحویل درب آدرس</h3>
+            <p>سفارش چاپ‌شده به آدرس شما ارسال می‌شود.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= STATS ================= -->
+    <!-- آمار قابل ویرایش: مقادیر واقعی را در data-value و متن نمایشی جایگزین کنید -->
+    <section class="stats" aria-labelledby="stats-title">
+      <div class="container">
+        <div class="stats__head" data-reveal>
+          <p class="eyebrow eyebrow--light">ایفل پرینت در یک نگاه</p>
+          <h2 id="stats-title">اعداد، نتیجهٔ یک مسیر دقیق</h2>
+        </div>
+        <ul class="stats__grid">
+          <li class="stat" data-reveal>
+            <span class="stat__value">۰۰۰+</span>
+            <span class="stat__label">سفارش موفق</span>
+          </li>
+          <li class="stat" data-reveal style="--i:1">
+            <span class="stat__value">۰۰۰,۰۰۰</span>
+            <span class="stat__label">صفحه چاپ‌شده</span>
+          </li>
+          <li class="stat" data-reveal style="--i:2">
+            <span class="stat__value">۰۰۰+</span>
+            <span class="stat__label">مشتری راضی</span>
+          </li>
+          <li class="stat" data-reveal style="--i:3">
+            <span class="stat__value">۰۰٪</span>
+            <span class="stat__label">رضایت مشتری</span>
+          </li>
+        </ul>
+        <p class="stats__note" data-reveal>اعداد نمایشی هستند و پس از دریافت آمار واقعی به‌روزرسانی می‌شوند.</p>
+      </div>
+    </section>
+
+    <!-- ================= CORPORATE ================= -->
+    <section class="section" id="corporate">
+      <div class="container">
+        <div class="corporate">
+          <div class="corporate__head" data-reveal>
+            <p class="eyebrow">همکاری سازمانی</p>
+            <h2>راهکارهای چاپ حرفه‌ای برای کسب‌وکارها</h2>
+            <p class="lead">ایفل پرینت خدمات چاپ و تکثیر اسناد را با قابلیت اطمینان بالا برای کسب‌وکارها، سازمان‌ها و تیم‌های حرفه‌ای ارائه می‌دهد.</p>
+            <a class="btn btn--primary" href="#contact">
+              درخواست همکاری سازمانی
+              <svg class="icon" aria-hidden="true"><use href="#i-arrow-left"/></svg>
+            </a>
+          </div>
+
+          <div class="corporate__cards">
+            <article class="corp-card" data-reveal>
+              <span class="corp-card__icon" aria-hidden="true"><svg class="icon"><use href="#i-layers"/></svg></span>
+              <div>
+                <h3>سفارش‌های چاپ انبوه</h3>
+                <p>تیراژ بالا با زمان‌بندی مشخص و کیفیت یکسان در تمام نسخه‌ها.</p>
+              </div>
+            </article>
+            <article class="corp-card" data-reveal style="--i:1">
+              <span class="corp-card__icon" aria-hidden="true"><svg class="icon"><use href="#i-building"/></svg></span>
+              <div>
+                <h3>چاپ اسناد سازمانی</h3>
+                <p>اسناد اداری، گزارش‌ها و مدارک داخلی با تنظیمات اختصاصی.</p>
+              </div>
+            </article>
+            <article class="corp-card" data-reveal style="--i:2">
+              <span class="corp-card__icon" aria-hidden="true"><svg class="icon"><use href="#i-users"/></svg></span>
+              <div>
+                <h3>همکاری‌های بلندمدت</h3>
+                <p>قرارداد همکاری برای نیازهای چاپی مستمر سازمان شما.</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= ABOUT ================= -->
+    <section class="section section--tint" id="about">
+      <div class="container about">
+        <div class="about__content" data-reveal>
+          <p class="eyebrow">درباره ایفل پرینت</p>
+          <h2>چاپ، با دقتی که به آن اعتماد می‌کنید</h2>
+          <p class="lead">ایفل پرینت چاپ اسناد و جزوه‌ها را از یک کار حضوری به تجربه‌ای آنلاین، شفاف و قابل پیش‌بینی تبدیل کرده است. تمرکز ما روی یک چیز است: خروجی‌ای که دقیقاً همان چیزی باشد که سفارش داده‌اید.</p>
+          <ul class="about__points">
+            <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>انتخاب تنظیمات چاپ در چند ثانیه</li>
+            <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>قیمت شفاف پیش از ثبت سفارش</li>
+            <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>پیگیری ساده تا تحویل سفارش</li>
+          </ul>
+          <a class="link-arrow" href="#contact">بیشتر درباره ایفل پرینت <svg class="icon" aria-hidden="true"><use href="#i-arrow-left"/></svg></a>
+        </div>
+
+        <div class="about__media" data-reveal style="--i:1">
+          <div class="about-art" aria-hidden="true">
+            <span class="about-art__glow"></span>
+            <span class="about-art__sheet about-art__sheet--back"></span>
+            <span class="about-art__sheet about-art__sheet--mid"></span>
+            <span class="about-art__sheet about-art__sheet--front"></span>
+            <span class="about-art__badge">
+              <svg class="icon"><use href="#i-shield"/></svg>
+              کیفیت چاپ حرفه‌ای
+            </span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="site-footer" id="contact">
+    <div class="container">
+      <div class="footer-cta" data-reveal>
+        <div>
+          <h2>آماده شروع سفارش هستید؟</h2>
+          <p>فایل خود را آپلود کنید و در چند دقیقه سفارش چاپ را ثبت کنید.</p>
+        </div>
+        <a class="btn btn--light btn--lg" href="#order">
+          شروع سفارش
+          <svg class="icon" aria-hidden="true"><use href="#i-arrow-left"/></svg>
+        </a>
+      </div>
+
+      <div class="footer__grid">
+        <div class="footer__brand">
+          <a class="brand brand--footer" href="#top" aria-label="ایفل پرینت، صفحه اصلی">
+            <span class="brand__mark" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none">
+                <path d="M7 3h6l5 5v13a1 1 0 0 1-1 1H7a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1Z" fill="#fff"/>
+                <path d="M13 3v5h5" fill="#cfdcf8"/>
+                <path d="M9 12h6M9 16h4" stroke="#315CCB" stroke-width="1.6" stroke-linecap="round"/>
+              </svg>
+            </span>
+            <span class="brand__text">
+              <strong>ایفل پرینت</strong>
+              <small>EIFFEL PRINT</small>
+            </span>
+          </a>
+          <p>چاپ آنلاین اسناد و جزوه با کیفیت حرفه‌ای، قیمت شفاف و تحویل درب منزل.</p>
+        </div>
+
+        <nav class="footer__col" aria-label="خدمات">
+          <h3>خدمات</h3>
+          <ul>
+            <li><a href="#services">چاپ جزوه و دفترچه</a></li>
+            <li><a href="#services">چاپ اسناد</a></li>
+            <li><a href="#services">چاپ رنگی</a></li>
+            <li><a href="#corporate">چاپ سازمانی</a></li>
+          </ul>
+        </nav>
+
+        <nav class="footer__col" aria-label="شرکت">
+          <h3>شرکت</h3>
+          <ul>
+            <li><a href="#about">درباره ما</a></li>
+            <li><a href="#how-it-works">چطور کار می‌کند</a></li>
+            <li><a href="#portfolio">نمونه کارها</a></li>
+            <li><a href="#contact">تماس با ما</a></li>
+          </ul>
+        </nav>
+
+        <nav class="footer__col" aria-label="پشتیبانی">
+          <h3>پشتیبانی</h3>
+          <ul>
+            <li><a href="#order">شروع سفارش</a></li>
+            <li><a href="#contact">پیگیری سفارش</a></li>
+            <li><a href="#contact">سوالات متداول</a></li>
+            <li><a href="#contact">شرایط استفاده</a></li>
+          </ul>
+        </nav>
+
+        <div class="footer__contact">
+          <h3>تماس</h3>
+          <!-- اطلاعات تماس را با جزئیات واقعی جایگزین کنید -->
+          <ul>
+            <li><svg class="icon" aria-hidden="true"><use href="#i-phone"/></svg><span>۰۲۱-۰۰۰۰۰۰۰۰</span></li>
+            <li><svg class="icon" aria-hidden="true"><use href="#i-mail"/></svg><span>info@eiffelprint.ir</span></li>
+            <li><svg class="icon" aria-hidden="true"><use href="#i-pin"/></svg><span>تهران، ایران</span></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer__bottom">
+        <p>© ۱۴۰۴ ایفل پرینت. تمامی حقوق محفوظ است.</p>
+        <a href="#top">بازگشت به بالا</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+  <script src="js/order-form.js"></script>
 </body>
 </html>
